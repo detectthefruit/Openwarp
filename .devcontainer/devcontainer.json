@@ -1,0 +1,20 @@
+{
+  "name": "Openwarp Codespace",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22-bullseye",
+  "postCreateCommand": "npm install",
+  "forwardPorts": [4173],
+  "portsAttributes": {
+    "4173": {
+      "label": "Openwarp Vite server",
+      "onAutoForward": "openPreview"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "esbenp.prettier-vscode",
+        "dbaeumer.vscode-eslint"
+      ]
+    }
+  }
+}

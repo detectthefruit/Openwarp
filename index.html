@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Openwarp</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div>
+          <h1>Openwarp</h1>
+          <p>Open-source Scratch / TurboWarp-compatible runtime that runs in GitHub Codespaces.</p>
+        </div>
+        <div class="controls">
+          <button id="load-button" type="button">Load .sb3</button>
+          <button id="sample-button" type="button">Sample Project</button>
+          <input id="project-file" type="file" accept=".sb3" hidden />
+        </div>
+      </header>
+
+      <main>
+        <aside class="sidebar">
+          <section>
+            <h2>Status</h2>
+            <p id="status">Initializing runtime…</p>
+          </section>
+          <section>
+            <h2>How to use</h2>
+            <ul>
+              <li>Open the app in a browser tab from Codespaces.</li>
+              <li>Click Load .sb3 and select a Scratch project file.</li>
+              <li>Click Sample Project to preview an example.</li>
+            </ul>
+          </section>
+        </aside>
+
+        <section class="canvas-panel">
+          <canvas id="scratch-canvas" width="480" height="360"></canvas>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

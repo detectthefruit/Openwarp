@@ -1,0 +1,21 @@
+{
+  "name": "openwarp",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Open source Scratch / TurboWarp-compatible runtime with Codespaces support.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "scratch-audio": "^2.0.268",
+    "scratch-render": "^2.2.84",
+    "scratch-storage": "^6.2.1",
+    "scratch-vm": "^5.0.300"
+  },
+  "devDependencies": {
+    "vite": "^5.4.1"
+  }
+}
